@@ -1,3 +1,9 @@
+## About this repo
+
+Jaswanth's copy of [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill), kept for social media work. It holds 13 Claude skills for running an Instagram account: Reel scripts with scored hooks, viral research in a niche, captions, carousels, stories, profile scoring, weekly plans, comments, replies, DMs, repurposing and post audits. There's also a humanizer that cleans AI-sounding text out of drafts. The skills only write, and nothing is posted without you. Install them by copying `skills/ig-*` into `~/.claude/skills/`, then fill in `templates/voice.md` with your brand voice.
+
+---
+
 # The Instagram agent skill
 
 Thirteen Claude skills that run an Instagram account. Free, MIT, no signup, no
